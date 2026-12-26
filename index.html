@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoneyFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>MoneyFlow</h1>
+        <p>Управляй своими финансами</p>
+    </header>
+
+    <main>
+        <section class="balance-card">
+            <p>Общий баланс</p>
+            <h2 id="balance">0 ₽</h2>
+
+            <div class="stats">
+                <div>
+                    <span>Доходы</span>
+                    <h3 id="income">0 ₽</h3>
+                </div>
+
+                <div>
+                    <span>Расходы</span>
+                    <h3 id="expense">0 ₽</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-card">
+            <h2>Новая операция</h2>
+
+            <input id="description" type="text"
+                placeholder="Название операции">
+
+            <input id="amount" type="number"
+                placeholder="Сумма в рублях">
+
+            <select id="type">
+                <option value="income">Доход</option>
+                <option value="expense">Расход</option>
+            </select>
+
+            <button id="addButton">Добавить операцию</button>
+        </section>
+
+        <section class="history">
+            <h2>История операций</h2>
+            <div id="transactions">
+                <p class="empty">Операций пока нет</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
